@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divyanshu Gumasta - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Scroll hint -->
+  <div class="scroll-hint" id="scrollHint">
+    <div class="scroll-hint-inner">
+      <span>Scroll down to explore</span>
+      <div class="scroll-arrow">
+        <div class="scroll-track">
+          <div class="scroll-progress" id="scrollProgress"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <main id="mainContent">
+    <!-- Stage 1: The Entrance (3D Environment) -->
+    <section id="stage-1" class="stage stage-1" data-stage="1">
+      <div id="stage-1-canvas"></div>
+      <div class="stage-overlay">
+        <h1 class="stage-title" id="stageTitle">Divyanshu Gumasta</h1>
+        <p class="stage-subtitle" id="stageSubtitle">Software Developer | AI/ML</p>
+        <p class="stage-description">I build practical software and systems</p>
+        <a href="#stage-2" class="stage-btn" id="exploreBtn">Explore</a>
+        <p class="nav-hint" id="navHint">Scroll down to journey through the world ahead</p>
+      </div>
+    </section>
+
+    <!-- Stage 2: The Archive -->
+    <section id="stage-2" class="stage stage-2" data-stage="2">
+      <div class="archive-container">
+        <div class="object-card" data-object="pocket-watch" id="pocketWatch">
+          <div class="object-face glass-face">
+            <div class="hands"><div class="hour-hand"></div><div class="minute-hand"></div><div class="second-hand"></div></div>
+          </div>
+          <div class="object-side">
+            <div class="engraving">Divyanshu Gumasta</div>
+            <div class="era">B.Tech Computer Science & Technology</div>
+          </div>
+        </div>
+
+        <div class="object-card" data-object="book" id="fieldBook">
+          <div class="object-spine">
+            <div class="title">Field Reports</div>
+          </div>
+          <div class="object-pages">
+            <div class="page"><span>Enumeration</span></div>
+            <div class="page"><span>GPS Tracking</span></div>
+            <div class="page"><span>Data Sync</span></div>
+          </div>
+        </div>
+
+        <div class="object-card" data-object="screen" id="projectsScreen">
+          <div class="screen-frame">
+            <div class="screen-content" id="projectsContent">
+              <h3>Projects</h3>
+              <p>MonsoonCast • LPG Agency • Lab Tools • FieldMitra</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="stage-nav">
+        <a href="#stage-1" class="nav-back">Back to Entrance</a>
+        <a href="#stage-3" class="nav-forward">See Work</a>
+      </div>
+    </section>
+
+    <!-- Stage 3: The Work -->
+    <section id="stage-3" class="stage stage-3" data-stage="3">
+      <div class="work-container">
+        <div class="project-card" data-project="monsooncast">
+          <div class="project-header">
+            <h3>MonsoonCast</h3>
+            <span class="project-tag">Rainfall Forecasting</span>
+          </div>
+          <div class="project-image" id="monsooncastImage"></div>
+          <div class="project-info">
+            <p>A 30-day rainfall forecasting system for farmers using gradient-boosted classifiers and an interactive Leaflet map visualizing rainfall, onset, break and revival probabilities with multilingual crop advice (>10 languages).</p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>gradient boosting</span>
+              <span>Leaflet</span>
+              <span>Apache Cordova</span>
+            </div>
+          </div>
+          <a href="#" class="project-link" target="_blank">View Details</a>
+        </div>
+
+        <div class="project-card" data-project="lpg-agency">
+          <div class="project-header">
+            <h3>LPG Agency Management Software</h3>
+            <span class="project-tag">Desktop Application</span>
+          </div>
+          <div class="project-image" id="lpgImage"></div>
+          <div class="project-info">
+            <p>Offline-first Windows desktop application for managing sales, purchases, customer/supplier ledgers, cylinder inventory, refundable deposits, FIFO stock costing, GST-aware billing, and PDF invoices with UPI QR codes and digital signatures.</p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>SQLite</span>
+              <span>PyInstaller</span>
+            </div>
+          </div>
+          <a href="#" class="project-link" target="_blank">View Details</a>
+        </div>
+
+        <div class="project-card" data-project="fieldmitra">
+          <div class="project-header">
+            <h3>FieldMitra</h3>
+            <span class="project-tag">Census System</span>
+          </div>
+          <div class="project-image" id="fieldmitraImage"></div>
+          <div class="project-info">
+            <p>Overall first place, Figma Makethon, NIT Raipur. Mobile-first census fieldwork system featuring enumerator/supervisor roles, offline data entry with synchronisation and conflict handling, GPS-based map tracking, digital questionnaires, and supervisor review workflows.</p>
+            <div class="project-tags">
+              <span>mobile-first</span>
+              <span>GPS</span>
+              <span>offline</span>
+            </div>
+          </div>
+          <a href="#" class="project-link" target="_blank">View Details</a>
+        </div>
+      </div>
+      <div class="stage-nav">
+        <a href="#stage-2" class="nav-back">Back to Archive</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2026 Divyanshu Gumasta</p>
+      <div class="footer-links">
+        <a href="https://github.com/DivyanshuGumasta" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/divyanshu-gumasta-aba512332/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:divyanshugumasta4933@gmail.com" class="email-link">divyanshugumasta4933@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Three.js fallback script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
