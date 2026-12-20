@@ -1,26 +1,154 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Divyanshu Gumasta — Portfolio Environment Prototype</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="Divyanshu Gumasta — software developer exploring the space between useful systems and thoughtful experiences.">
+  <title>Divyanshu Gumasta — Software Developer</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- 3D world canvas -->
+  <a class="skip-link" href="#main">Skip to content</a>
   <div id="world" aria-hidden="true"></div>
   <div class="world-vignette" aria-hidden="true"></div>
+  <div class="world-grain" aria-hidden="true"></div>
+  <div class="loading-mark" id="loading-mark" aria-hidden="true"><span></span><small>ENTERING THE ARCHIVE</small></div>
 
-  <!-- Minimal identity overlay: always readable HTML, never dominates the scene -->
-  <div id="identity-bar" class="identity-bar" aria-label="Divyanshu Gumasta — Software Developer | AI/ML">
-    <span class="identity-name">Divyanshu Gumasta</span>
-    <span class="identity-role">Software Developer | AI/ML</span>
-  </div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Divyanshu Gumasta, back to top"><span class="brand-mark">D</span><span>DIVYANSHU GUMASTA</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#work">Selected work</a>
+      <a href="#skills">Toolkit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="availability" href="mailto:divyanshugumasta4933@gmail.com"><span class="availability-dot"></span>Open to opportunities</a>
+  </header>
 
-  <!-- Three.js and GSAP via CDN -->
+  <main id="main">
+    <section class="chapter hero" id="top" data-world="0" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A DEVELOPER'S ARCHIVE <span class="eyebrow-index">01 — 05</span></p>
+        <h1 id="hero-title">Divyanshu<br><em>Gumasta.</em></h1>
+        <p class="hero-role">Software developer <span>·</span> AI / ML</p>
+        <p class="hero-intro">I build practical software, explore intelligent systems, and care about the details that make technology feel considered.</p>
+        <div class="hero-actions">
+          <a class="text-link" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
+          <a class="quiet-link" href="mailto:divyanshugumasta4933@gmail.com">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-caption"><span>AN UNFAMILIAR PLACE, A FEW THINGS WORTH DISCOVERING.</span><span>SCROLL TO DESCEND <b>↓</b></span></div>
+      <div class="hero-coordinate" aria-hidden="true">21° 11′ N&nbsp;&nbsp; 81° 17′ E</div>
+    </section>
+
+    <section class="chapter about" id="about" data-world="1" aria-labelledby="about-title">
+      <div class="section-shell about-shell">
+        <div class="section-marker"><span>02</span><i></i><small>THE PERSON</small></div>
+        <div class="about-copy">
+          <p class="eyebrow">A LITTLE CONTEXT</p>
+          <h2 id="about-title">Curiosity first.<br><em>Then the craft.</em></h2>
+          <p class="large-copy">I'm a computer science student drawn to the point where engineering meets real-world usefulness.</p>
+          <p class="body-copy">Most of my learning happens by building: a forecasting tool for farmers, an offline-first billing system for an LPG agency, or small utilities that remove repetitive work. I enjoy understanding a problem end to end — then making the solution dependable enough for someone else to use.</p>
+          <p class="body-copy">I'm especially interested in software development and applied AI/ML, with a soft spot for systems that have to work beyond a perfect demo.</p>
+          <a class="text-link" href="#journey">A little of the journey <span aria-hidden="true">↘</span></a>
+        </div>
+        <aside class="about-note">
+          <span class="note-rule"></span>
+          <p class="note-label">CURRENT CHAPTER</p>
+          <p class="note-title">B.Tech · Computer Science &amp; Technology</p>
+          <p class="note-meta">Honours · AI / ML<br>Shri Shankaracharya Professional University<br>2024 — 2028</p>
+          <span class="note-coordinate">DURG, CHHATTISGARH · INDIA</span>
+        </aside>
+      </div>
+    </section>
+
+    <section class="chapter work" id="work" data-world="2" aria-labelledby="work-title">
+      <div class="section-shell work-shell">
+        <div class="section-marker"><span>03</span><i></i><small>THE WORK</small></div>
+        <div class="work-heading">
+          <div>
+            <p class="eyebrow">SELECTED BUILDS &amp; EXPERIMENTS</p>
+            <h2 id="work-title">Things made<br><em>with intent.</em></h2>
+          </div>
+          <p class="work-intro">A selection of systems, tools, and prototypes. Different problems; the same instinct to make something useful.</p>
+        </div>
+        <div class="project-browser" id="project-browser">
+          <div class="project-list" role="tablist" aria-label="Projects">
+            <button class="project-tab is-active" id="tab-monsooncast" role="tab" aria-selected="true" aria-controls="project-detail" data-project="monsooncast"><span class="project-number">01</span><span class="project-tab-title">MonsoonCast</span><span class="project-tab-arrow">↗</span></button>
+            <button class="project-tab" id="tab-agni-gas" role="tab" aria-selected="false" aria-controls="project-detail" data-project="agni-gas"><span class="project-number">02</span><span class="project-tab-title">Agni Gas</span><span class="project-tab-arrow">↗</span></button>
+            <button class="project-tab" id="tab-lab-tools" role="tab" aria-selected="false" aria-controls="project-detail" data-project="lab-tools"><span class="project-number">03</span><span class="project-tab-title">Lab Report Tools</span><span class="project-tab-arrow">↗</span></button>
+            <button class="project-tab" id="tab-fieldmitra" role="tab" aria-selected="false" aria-controls="project-detail" data-project="fieldmitra"><span class="project-number">04</span><span class="project-tab-title">FieldMitra</span><span class="project-tab-arrow">↗</span></button>
+            <button class="project-tab" id="tab-gesture" role="tab" aria-selected="false" aria-controls="project-detail" data-project="gesture"><span class="project-number">05</span><span class="project-tab-title">Hand-Gesture Recognition</span><span class="project-tab-arrow">↗</span></button>
+          </div>
+          <article class="project-detail" id="project-detail" role="tabpanel" aria-labelledby="tab-monsooncast" tabindex="0">
+            <div class="project-art art-rain" aria-hidden="true"><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-core"></span><span class="art-rainline"></span><span class="art-caption">FIELD / 01</span></div>
+            <div class="project-meta"><span id="project-kicker">CASE STUDY / 01</span><span id="project-kind">APPLIED MACHINE LEARNING</span></div>
+            <h3 id="project-title">MonsoonCast</h3>
+            <p class="project-subtitle" id="project-subtitle">30-day rainfall forecasting for farmers</p>
+            <div class="project-description" id="project-description"><p>Farmers need more than a same-day forecast. MonsoonCast explores how a longer view of rainfall can support decisions across a season.</p><p>It uses a 0.05° spatial grid and four weekly gradient-boosted classifiers, with crop advice and multilingual presentation layered over the forecast.</p></div>
+            <div class="project-stack" id="project-stack"><span>Python</span><span>Gradient boosting</span><span>Leaflet</span><span>Apache Cordova</span></div>
+          </article>
+        </div>
+        <p class="work-footnote"><span>NOTE</span> Some projects are working software; others began as prototypes or competition entries. Their status is described individually.</p>
+      </div>
+    </section>
+
+    <section class="chapter skills" id="skills" data-world="3" aria-labelledby="skills-title">
+      <div class="section-shell skills-shell">
+        <div class="section-marker"><span>04</span><i></i><small>THE TOOLKIT</small></div>
+        <div class="skills-intro">
+          <p class="eyebrow">TOOLS ARE A MEANS, NOT THE POINT</p>
+          <h2 id="skills-title">A growing<br><em>set of instruments.</em></h2>
+          <p class="body-copy">I tend to choose tools around the problem: the simplest stack that can be understood, maintained, and used.</p>
+        </div>
+        <div class="skill-columns">
+          <div class="skill-group"><span class="skill-index">I / LANGUAGES</span><h3>Writing the logic</h3><p>C++ <span>·</span> Python <span>·</span> JavaScript <span>·</span> SQL <span>·</span> HTML / CSS</p></div>
+          <div class="skill-group"><span class="skill-index">II / APPLICATIONS</span><h3>Making it useful</h3><p>Flask <span>·</span> FastAPI <span>·</span> SQLite <span>·</span> Apache Cordova <span>·</span> Leaflet</p></div>
+          <div class="skill-group"><span class="skill-index">III / DATA &amp; ML</span><h3>Finding the signal</h3><p>Scikit-learn <span>·</span> Gradient boosting <span>·</span> OpenCV <span>·</span> Exploratory data analysis</p></div>
+          <div class="skill-group"><span class="skill-index">IV / WORKFLOW</span><h3>Building &amp; shipping</h3><p>Git &amp; GitHub <span>·</span> Linux <span>·</span> PyInstaller <span>·</span> Figma <span>·</span> REST APIs</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter journey" id="journey" data-world="4" aria-labelledby="journey-title">
+      <div class="section-shell journey-shell">
+        <div class="section-marker"><span>05</span><i></i><small>THE JOURNEY</small></div>
+        <div class="journey-heading"><p class="eyebrow">STILL IN PROGRESS</p><h2 id="journey-title">A few marks<br><em>along the way.</em></h2></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-date">2024 — 2028</span><div><h3>B.Tech · Computer Science &amp; Technology</h3><p>Honours in AI/ML · Shri Shankaracharya Professional University</p></div><span class="timeline-kind">EDUCATION</span></article>
+          <article class="timeline-item"><span class="timeline-date">COMPETITION</span><div><h3>FieldMitra · Figma Makethon</h3><p>Overall first place at NIT Raipur for a mobile-first census fieldwork concept.</p></div><span class="timeline-kind">RECOGNITION</span></article>
+          <article class="timeline-item"><span class="timeline-date">COMPETITION</span><div><h3>Hand-Gesture Recognition</h3><p>Second place in a model competition for a gesture-based home-control and alert prototype.</p></div><span class="timeline-kind">RECOGNITION</span></article>
+          <article class="timeline-item"><span class="timeline-date">NOV — DEC 2026</span><div><h3>Agni Gas · Agency Management Software</h3><p>Designed and built an offline-first Windows application for everyday agency operations.</p></div><span class="timeline-kind">INDEPENDENT BUILD</span></article>
+        </div>
+        <p class="timeline-note">This archive is intentionally unfinished. There is more to learn, build, and improve.</p>
+      </div>
+    </section>
+
+    <section class="chapter contact" id="contact" data-world="5" aria-labelledby="contact-title">
+      <div class="section-shell contact-shell">
+        <div class="section-marker"><span>06</span><i></i><small>THE NEXT PAGE</small></div>
+        <div class="contact-copy">
+          <p class="eyebrow">THE ARCHIVE REMAINS OPEN</p>
+          <h2 id="contact-title">Have something<br><em>worth building?</em></h2>
+          <p class="large-copy">I'm interested in thoughtful engineering, useful products, and opportunities to learn by doing.</p>
+          <a class="contact-email" href="mailto:divyanshugumasta4933@gmail.com">divyanshugumasta4933@gmail.com <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-bottom"><span>DIVYANSHU GUMASTA · SOFTWARE DEVELOPER / AI·ML</span><div><a href="https://github.com/DivyanshuGumasta" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/divyanshu-gumasta-aba512332/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a></div><a href="#top" class="back-top">BACK TO THE BEGINNING ↑</a></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+  <noscript><div class="no-script">This portfolio uses JavaScript for its 3D environment and project selector. The main content remains available by scrolling.</div></noscript>
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-
+  <script src="data.js"></script>
+  <script src="world.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

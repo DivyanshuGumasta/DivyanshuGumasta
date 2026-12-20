@@ -1,124 +1,62 @@
-/**
- * data.js — Portfolio content, intentionally separated from all visual/scene code.
- * Change how a project is represented without touching its content, and vice versa.
- */
+/* Portfolio content. Keep project facts here; presentation lives in app.js/style.css. */
 window.PORTFOLIO = {
   identity: {
     name: "Divyanshu Gumasta",
-    role: "Software Developer | AI/ML",
+    role: "Software developer · AI / ML",
     email: "divyanshugumasta4933@gmail.com",
     github: "https://github.com/DivyanshuGumasta",
     linkedin: "https://www.linkedin.com/in/divyanshu-gumasta-aba512332/"
   },
-
-  timeline: [
-    {
-      date: "2024 — 2028",
-      title: "B.Tech Computer Science & Technology (Honours)",
-      detail: "Specialisation in AI/ML · Shri Shankaracharya Professional University"
-    },
-    {
-      date: "Ongoing",
-      title: "MonsoonCast — Rainfall Forecasting for Farmers",
-      detail: "30-day forecasting system with a 0.05° grid and interactive Leaflet map"
-    },
-    {
-      date: "Nov — Dec 2026",
-      title: "LPG Agency Management Software",
-      detail: "Freelance offline-first Windows desktop application"
-    },
-    {
-      date: "Recognition",
-      title: "FieldMitra — Figma Makethon, NIT Raipur",
-      detail: "Overall first place · mobile-first census fieldwork system"
-    },
-    {
-      date: "Recognition",
-      title: "Hand-Gesture Recognition",
-      detail: "Second place, model competition · Arduino / Python / OpenCV"
-    }
-  ],
-
-  labTools: {
-    kicker: "Artefact / The Field Book",
-    title: "Lab Report Tools",
-    subtitle: "A student web toolkit that reduces repetitive laboratory report preparation.",
-    sections: [
-      {
-        heading: "PDF cropping",
-        body: "Crop PDFs with overlapping crop boxes — select overlapping regions efficiently before printing."
-      },
-      {
-        heading: "Mixed printing layouts",
-        body: "Flexible layouts that mix PDF content with embedded images for lab reports."
-      },
-      {
-        heading: "Automated documents",
-        body: "Generates college-format front pages, certificates and indexes automatically."
-      },
-      {
-        heading: "Real use",
-        body: "Shared with students at college and used heavily around submission periods."
-      }
-    ]
-  },
-
   projects: {
     monsooncast: {
-      kicker: "Case study / 01",
-      title: "MonsoonCast",
-      subtitle: "30-day rainfall forecasting for farmers",
-      sections: [
-        {
-          heading: "The problem",
-          body: "Farmers need lead time on rainfall — not just whether it will rain today, but how the season will unfold across a region."
-        },
-        {
-          heading: "Approach",
-          body: "A 0.05-degree spatial grid with four weekly gradient-boosted classifiers, each specialised for a different forecast lead time."
-        },
-        {
-          heading: "Interface",
-          body: "An interactive Leaflet map visualises rainfall, onset, break and revival probabilities, with rule-based crop advice and multilingual messages in more than 10 languages."
-        }
+      number: "01", kicker: "CASE STUDY / 01", kind: "APPLIED MACHINE LEARNING",
+      title: "MonsoonCast", subtitle: "30-day rainfall forecasting for farmers",
+      art: "rain",
+      paragraphs: [
+        "Farmers need more than a same-day forecast. MonsoonCast explores how a longer view of rainfall can support decisions across a season.",
+        "It uses a 0.05° spatial grid and four weekly gradient-boosted classifiers, with crop advice and multilingual presentation layered over the forecast."
       ],
-      stack: ["Python", "gradient boosting", "JavaScript", "Leaflet", "Apache Cordova"]
+      stack: ["Python", "Gradient boosting", "Leaflet", "Apache Cordova"]
     },
-    "lpg-agency": {
-      kicker: "Case study / 02",
-      title: "LPG Agency Management Software",
-      subtitle: "Offline-first Windows desktop application · Nov–Dec 2026",
-      sections: [
-        {
-          heading: "Scope",
-          body: "Independently developed a complete offline-first desktop application for an LPG agency."
-        },
-        {
-          heading: "Features",
-          body: "Sales, purchases, customer and supplier ledgers; cylinder inventory and refundable deposits; FIFO stock costing and GST-aware billing; PDF invoices with UPI QR codes and digital signatures; backup and restore."
-        },
-        {
-          heading: "Delivery",
-          body: "Packaged as a Windows installer for direct use."
-        }
+    "agni-gas": {
+      number: "02", kicker: "CASE STUDY / 02", kind: "DESKTOP SOFTWARE",
+      title: "Agni Gas", subtitle: "Offline-first LPG agency management",
+      art: "mechanical",
+      paragraphs: [
+        "An independently built Windows application for the day-to-day operations of an LPG agency. It was designed to remain useful without relying on a constant internet connection.",
+        "The system brings sales, purchases, customer and supplier ledgers, cylinder inventory, deposits, FIFO stock costing, GST-aware billing, PDF invoices, and backup/restore into one workflow."
       ],
-      stack: ["Python", "Flask", "SQLite", "HTML", "CSS", "JavaScript", "Waitress", "PyWebView", "PyInstaller", "NSIS"]
+      stack: ["Python", "Flask", "SQLite", "PyWebView", "PyInstaller", "NSIS"]
+    },
+    "lab-tools": {
+      number: "03", kicker: "CASE STUDY / 03", kind: "WEB TOOLKIT",
+      title: "Lab Report Tools", subtitle: "Less repetitive work before submission day",
+      art: "documents",
+      paragraphs: [
+        "A student-focused web toolkit created to make routine laboratory report preparation less tedious.",
+        "It supports PDF cropping with overlapping crop boxes, mixed PDF/image printing layouts, and the generation of college-format front pages, certificates, and indexes. It has been shared with students and used during submission periods."
+      ],
+      stack: ["Web development", "PDF tooling", "JavaScript", "HTML / CSS"]
     },
     fieldmitra: {
-      kicker: "Case study / 03",
-      title: "FieldMitra",
-      subtitle: "Overall first place · Figma Makethon, NIT Raipur",
-      sections: [
-        {
-          heading: "Purpose",
-          body: "A mobile-first census fieldwork system designed for enumerators and supervisors working in the field."
-        },
-        {
-          heading: "Features",
-          body: "Enumerator and supervisor roles; offline data entry with synchronisation and conflict handling; GPS-based map tracking; digital questionnaires; and supervisor review workflows."
-        }
+      number: "04", kicker: "CASE STUDY / 04", kind: "DESIGN / PROTOTYPE",
+      title: "FieldMitra", subtitle: "A fieldwork system for enumerators and supervisors",
+      art: "map",
+      paragraphs: [
+        "A mobile-first census fieldwork concept developed for a Figma Makethon at NIT Raipur, where the team received overall first place.",
+        "The design brought together digital questionnaires, offline data entry and synchronisation, GPS-based field tracking, and supervisor review workflows."
       ],
-      stack: ["mobile-first", "offline sync", "conflict handling", "GPS tracking", "questionnaires"]
+      stack: ["Figma", "Mobile-first UX", "Offline workflows", "GPS mapping"]
+    },
+    gesture: {
+      number: "05", kicker: "EXPERIMENT / 05", kind: "COMPUTER VISION",
+      title: "Hand-Gesture Recognition", subtitle: "A gesture-driven home-control prototype",
+      art: "gesture",
+      paragraphs: [
+        "A computer-vision experiment using hand gestures as a simple interface for controlling home devices.",
+        "The prototype combined Python and OpenCV with Arduino hardware, and included a danger-gesture alert concept using a CCTV feed. It received second place in a model competition."
+      ],
+      stack: ["Python", "OpenCV", "Arduino", "Computer vision"]
     }
   }
 };
