@@ -13,45 +13,55 @@ This is an immersive 3D portfolio website that invites visitors to enter an unfa
 - **Physicality**: Materiality, fog, dust, carefully composed environments over generic nebulae/galaxies
 - **Scale**: Sense of mystery and isolation — encountering something incomprehensible
 
-## Navigation Philosophy
+## Creative Vision — Environment Prototype
 
-### Scroll-Driven Camera
+This task redesigns the portfolio's opening environment as a standalone fantasy scene.
+The visitor enters an enormous, mysterious world with three depth layers:
+  • Background: a restrained cosmos of distant stars.
+  • Middle ground: ancient, irregular architectural structures.
+  • Foreground: a hand‑crafted stone table with a pocket watch and closed book as
+    static environmental props (interactions to be designed later).
 
-- Scrolling moves the camera through the world along a planned path
-- Smooth, intentional easing — user travels through locations, not just past sections
-- Progressively reveals new objects, environments, and content
-- Never hijacks browser scrolling in an unusable way
-- Respects `prefers-reduced-motion` — instant scroll or reduced animation
+The atmosphere draws from Genshin Impact's mysterious ruins and the Grey Fog of
+Lord of the Mysteries — visual inspirations, not reproduced assets.
 
-### Object Interaction
+The overarching portfolio vision (across all iterations) remains:
+  • Immersion: the visitor feels they are floating through a carefully composed world.
+  • Layered depth: fog, dust, and structures at varying distances create scale.
+  • Restrained aesthetic: charcoal, deep black, stone, ash grey, muted silver, brass
+    accents. No neon, no colourful gradients, no generic AI styling.
+  • Content ↔ scene separation: portfolio content lives in `data.js` / HTML text;
+    the 3D environment is a visual layer that can be replaced without rewriting content.
+  • Progressive enhancement: 3D is the enhancement; a sensible no‑WebGL fallback
+    and `prefers-reduced-motion` support are required.
+  • Iterative development: this environment prototype is a baseline. Future sessions
+    will add artefact interactions, project case studies, and other stages. The
+    AGENTS.md principles continue as design guidelines, not immutable specs.
 
-- Clickable objects open sections, trigger animations, focus camera, or reveal information
-- Offer shortcuts for direct exploration
-- **Never** force visitors to discover clickable objects to understand/navigate
-- Clear visual navigation, visible scroll hints, section indicators, conventional controls
-- Must remain accessible via keyboard and touch
+## Creative Vision — Environment Prototype
 
-## Stage Structure
+This task redesigns the portfolio's opening environment as a standalone fantasy scene.
+The visitor enters an enormous, mysterious world with three depth layers:
+  • Background: a restrained cosmos of distant stars.
+  • Middle ground: ancient, irregular architectural structures.
+  • Foreground: a hand‑crafted stone table with a pocket watch and closed book as
+    static environmental props (interactions to be designed later).
 
-### Stage 1: The Entrance
-- Atmospheric 3D opening environment
-- Visitor faces a large mysterious presence/structure floating in foggy space
-- Name and professional identity displayed
-- Subtle navigation hint: "Scroll down to journey through the world ahead"
+The atmosphere draws from Genshin Impact's mysterious ruins and the Grey Fog of
+Lord of the Mysteries — visual inspirations, not reproduced assets.
 
-### Stage 2: The Archive
-- Floating objects/artefacts including an antique pocket watch
-- Clicking the pocket watch opens an interactive timeline of professional/academic journey
-- Other objects: field book, projects screen
-- Visual navigation back/forth between stages
-
-### Stage 3: The Work
-- Projects presented through a visual metaphor
-- At least one real project with meaningful description and detail route
-- Demonstrates 3D environment transitioning to other visual styles
-- Remaining sections can be conventional for now
-
-**Creative freedom**: Different sections may use different presentation styles. Transitions between styles must feel intentional and gradual — avoid abrupt shifts between unrelated aesthetics.
+The overarching portfolio vision (across all iterations) remains:
+  • Immersion: the visitor feels they are floating through a carefully composed world.
+  • Layered depth: fog, dust, and structures at varying distances create scale.
+  • Restrained aesthetic: charcoal, deep black, stone, ash grey, muted silver, brass
+    accents. No neon, no colourful gradients, no generic AI styling.
+  • Content ↔ scene separation: portfolio content lives in `data.js` / HTML text;
+    the 3D environment is a visual layer that can be replaced without rewriting content.
+  • Progressive enhancement: 3D is the enhancement; a sensible no‑WebGL fallback
+    and `prefers-reduced-motion` support are required.
+  • Iterative development: this environment prototype is a baseline. Future sessions
+    will add artefact interactions, project case studies, and other stages. The
+    AGENTS.md principles continue as design guidelines, not immutable specs.
 
 ## Professional Usability (Critical)
 
