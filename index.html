@@ -3,152 +3,260 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Divyanshu Gumasta - Portfolio</title>
+  <meta name="description" content="Divyanshu Gumasta — Software Developer | AI/ML. An immersive journey through practical software, systems and projects.">
+  <title>Divyanshu Gumasta — Software Developer | AI/ML</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Scroll hint -->
-  <div class="scroll-hint" id="scrollHint">
-    <div class="scroll-hint-inner">
-      <span>Scroll down to explore</span>
-      <div class="scroll-arrow">
-        <div class="scroll-track">
-          <div class="scroll-progress" id="scrollProgress"></div>
-        </div>
-      </div>
-    </div>
+  <!-- Fixed atmospheric 3D world -->
+  <div id="world" aria-hidden="true"></div>
+  <div class="world-vignette" aria-hidden="true"></div>
+
+  <!-- Conventional navigation (always available) -->
+  <header class="site-header">
+    <a href="#entrance" class="logo" aria-label="Divyanshu Gumasta — home">DG<span class="logo-dot">.</span></a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#entrance">Entrance</a></li>
+        <li><a href="#archive">Archive</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="mailto:divyanshugumasta4933@gmail.com" class="nav-contact">Get in touch</a>
+  </header>
+
+  <!-- Scroll progress rail -->
+  <div class="progress-rail" aria-hidden="true">
+    <div class="progress-fill" id="progressFill"></div>
+    <span class="progress-label" id="progressLabel">01 / 05</span>
   </div>
 
-  <!-- Main content -->
+  <!-- Scroll hint -->
+  <div class="scroll-hint" id="scrollHint" aria-hidden="true">
+    <span>Scroll to travel</span>
+    <div class="scroll-track"><div class="scroll-dot"></div></div>
+  </div>
+
   <main id="mainContent">
-    <!-- Stage 1: The Entrance (3D Environment) -->
-    <section id="stage-1" class="stage stage-1" data-stage="1">
-      <div id="stage-1-canvas"></div>
-      <div class="stage-overlay">
-        <h1 class="stage-title" id="stageTitle">Divyanshu Gumasta</h1>
-        <p class="stage-subtitle" id="stageSubtitle">Software Developer | AI/ML</p>
-        <p class="stage-description">I build practical software and systems</p>
-        <a href="#stage-2" class="stage-btn" id="exploreBtn">Explore</a>
-        <p class="nav-hint" id="navHint">Scroll down to journey through the world ahead</p>
+    <!-- STAGE 1 — THE ENTRANCE -->
+    <section id="entrance" class="stage stage--entrance" data-stage="1" data-label="Entrance">
+      <div class="stage-inner">
+        <p class="eyebrow">A journey into the work of</p>
+        <h1 class="hero-title">Divyanshu<br>Gumasta</h1>
+        <p class="hero-role">Software Developer <span class="sep">|</span> AI/ML</p>
+        <p class="hero-note">I build practical software and systems — not just demonstrations.</p>
+        <div class="hero-actions">
+          <a href="#archive" class="btn btn--primary">Enter the archive</a>
+          <a href="#work" class="btn btn--ghost">Skip to work</a>
+        </div>
+        <p class="hero-hint">Scroll gently — the camera moves with you.</p>
       </div>
     </section>
 
-    <!-- Stage 2: The Archive -->
-    <section id="stage-2" class="stage stage-2" data-stage="2">
-      <div class="archive-container">
-        <div class="object-card" data-object="pocket-watch" id="pocketWatch">
-          <div class="object-face glass-face">
-            <div class="hands"><div class="hour-hand"></div><div class="minute-hand"></div><div class="second-hand"></div></div>
-          </div>
-          <div class="object-side">
-            <div class="engraving">Divyanshu Gumasta</div>
-            <div class="era">B.Tech Computer Science & Technology</div>
-          </div>
+    <!-- STAGE 2 — THE ARCHIVE -->
+    <section id="archive" class="stage stage--archive" data-stage="2" data-label="Archive">
+      <div class="stage-inner">
+        <div class="section-heading">
+          <span class="section-index">02 / THE ARCHIVE</span>
+          <h2>Artefacts of a journey</h2>
+          <p>Floating in the fog are objects that hold a record. Click them — or keep scrolling.</p>
         </div>
 
-        <div class="object-card" data-object="book" id="fieldBook">
-          <div class="object-spine">
-            <div class="title">Field Reports</div>
-          </div>
-          <div class="object-pages">
-            <div class="page"><span>Enumeration</span></div>
-            <div class="page"><span>GPS Tracking</span></div>
-            <div class="page"><span>Data Sync</span></div>
-          </div>
-        </div>
-
-        <div class="object-card" data-object="screen" id="projectsScreen">
-          <div class="screen-frame">
-            <div class="screen-content" id="projectsContent">
-              <h3>Projects</h3>
-              <p>MonsoonCast • LPG Agency • Lab Tools • FieldMitra</p>
+        <div class="artefacts">
+          <article class="artefact artefact--watch" id="pocketWatch" tabindex="0" role="button" aria-label="Open the professional timeline">
+            <div class="watch">
+              <div class="watch-ring">
+                <div class="watch-face">
+                  <span class="watch-mark watch-mark--12">XII</span>
+                  <span class="watch-mark watch-mark--3">III</span>
+                  <span class="watch-mark watch-mark--6">VI</span>
+                  <span class="watch-mark watch-mark--9">IX</span>
+                  <div class="watch-hand watch-hand--hour"></div>
+                  <div class="watch-hand watch-hand--minute"></div>
+                  <div class="watch-pin"></div>
+                </div>
+              </div>
+              <div class="watch-crown"></div>
             </div>
-          </div>
+            <div class="artefact-meta">
+              <h3>The Pocket Watch</h3>
+              <p>Professional &amp; academic timeline</p>
+              <span class="artefact-action">Open timeline →</span>
+            </div>
+          </article>
+
+          <article class="artefact artefact--book" id="fieldBook" tabindex="0" role="button" aria-label="Open lab report tools information">
+            <div class="book">
+              <div class="book-spine"></div>
+              <div class="book-cover">
+                <span class="book-title">LAB<br>REPORT<br>TOOLS</span>
+                <span class="book-stamp">FIELD<br>EDITION</span>
+              </div>
+              <div class="book-pages"></div>
+            </div>
+            <div class="artefact-meta">
+              <h3>The Field Book</h3>
+              <p>Tools built for students</p>
+              <span class="artefact-action">Read more →</span>
+            </div>
+          </article>
+
+          <article class="artefact artefact--screen" id="projectsScreen" tabindex="0" role="button" aria-label="Go to work section">
+            <div class="screen">
+              <div class="screen-glow"></div>
+              <div class="screen-inner">
+                <span class="screen-scan"></span>
+                <p class="screen-line screen-line--1">&gt; projects.load()</p>
+                <p class="screen-line screen-line--2">05 artefacts found</p>
+                <p class="screen-line screen-line--3">_[ view work ]_</p>
+              </div>
+              <div class="screen-stand"></div>
+            </div>
+            <div class="artefact-meta">
+              <h3>The Old Screen</h3>
+              <p>A gateway to the work</p>
+              <span class="artefact-action">Go to work →</span>
+            </div>
+          </article>
         </div>
-      </div>
-      <div class="stage-nav">
-        <a href="#stage-1" class="nav-back">Back to Entrance</a>
-        <a href="#stage-3" class="nav-forward">See Work</a>
       </div>
     </section>
 
-    <!-- Stage 3: The Work -->
-    <section id="stage-3" class="stage stage-3" data-stage="3">
-      <div class="work-container">
-        <div class="project-card" data-project="monsooncast">
-          <div class="project-header">
-            <h3>MonsoonCast</h3>
-            <span class="project-tag">Rainfall Forecasting</span>
-          </div>
-          <div class="project-image" id="monsooncastImage"></div>
-          <div class="project-info">
-            <p>A 30-day rainfall forecasting system for farmers using gradient-boosted classifiers and an interactive Leaflet map visualizing rainfall, onset, break and revival probabilities with multilingual crop advice (>10 languages).</p>
-            <div class="project-tags">
-              <span>Python</span>
-              <span>gradient boosting</span>
-              <span>Leaflet</span>
-              <span>Apache Cordova</span>
-            </div>
-          </div>
-          <a href="#" class="project-link" target="_blank">View Details</a>
+    <!-- STAGE 3 — THE WORK -->
+    <section id="work" class="stage stage--work" data-stage="3" data-label="Work">
+      <div class="stage-inner">
+        <div class="section-heading">
+          <span class="section-index">03 / THE WORK</span>
+          <h2>Things built to be used</h2>
+          <p>Selected projects. Each card links to its full details.</p>
         </div>
 
-        <div class="project-card" data-project="lpg-agency">
-          <div class="project-header">
-            <h3>LPG Agency Management Software</h3>
-            <span class="project-tag">Desktop Application</span>
-          </div>
-          <div class="project-image" id="lpgImage"></div>
-          <div class="project-info">
-            <p>Offline-first Windows desktop application for managing sales, purchases, customer/supplier ledgers, cylinder inventory, refundable deposits, FIFO stock costing, GST-aware billing, and PDF invoices with UPI QR codes and digital signatures.</p>
-            <div class="project-tags">
-              <span>Python</span>
-              <span>Flask</span>
-              <span>SQLite</span>
-              <span>PyInstaller</span>
+        <div class="projects">
+          <article class="project" id="monsooncast" data-project="monsooncast">
+            <div class="project-visual project-visual--rain">
+              <div class="rain-grid"></div>
+              <span class="project-visual-label">MONSOONCAST / 30-DAY FORECAST</span>
             </div>
-          </div>
-          <a href="#" class="project-link" target="_blank">View Details</a>
-        </div>
+            <div class="project-body">
+              <div class="project-top"><span class="project-no">01</span><span class="project-type">Forecasting system</span></div>
+              <h3>MonsoonCast</h3>
+              <p class="project-desc">A 30-day rainfall forecasting system for farmers. Uses a 0.05° spatial grid and four weekly gradient-boosted classifiers for different forecast lead times. An interactive Leaflet map visualises rainfall, onset, break and revival probabilities, paired with rule-based crop advice and multilingual messages in 10+ languages.</p>
+              <div class="tags"><span>Python</span><span>gradient boosting</span><span>JavaScript</span><span>Leaflet</span><span>Apache Cordova</span></div>
+              <a class="project-link" href="#monsooncast" data-project-link="monsooncast">Read the full case study →</a>
+            </div>
+          </article>
 
-        <div class="project-card" data-project="fieldmitra">
-          <div class="project-header">
-            <h3>FieldMitra</h3>
-            <span class="project-tag">Census System</span>
-          </div>
-          <div class="project-image" id="fieldmitraImage"></div>
-          <div class="project-info">
-            <p>Overall first place, Figma Makethon, NIT Raipur. Mobile-first census fieldwork system featuring enumerator/supervisor roles, offline data entry with synchronisation and conflict handling, GPS-based map tracking, digital questionnaires, and supervisor review workflows.</p>
-            <div class="project-tags">
-              <span>mobile-first</span>
-              <span>GPS</span>
-              <span>offline</span>
+          <article class="project" id="lpg-agency" data-project="lpg-agency">
+            <div class="project-visual project-visual--ledger">
+              <div class="ledger-lines"></div>
+              <span class="project-visual-label">LPG / OFFLINE DESKTOP</span>
             </div>
-          </div>
-          <a href="#" class="project-link" target="_blank">View Details</a>
+            <div class="project-body">
+              <div class="project-top"><span class="project-no">02</span><span class="project-type">Desktop application</span></div>
+              <h3>LPG Agency Management Software</h3>
+              <p class="project-desc">An offline-first Windows desktop application developed freelance. Manages sales, purchases, customer and supplier ledgers, cylinder inventory and refundable deposits, with FIFO stock costing, GST-aware billing, PDF invoices carrying UPI QR codes and digital signatures, backup/restore, and a packaged installer. Built Nov–Dec 2026.</p>
+              <div class="tags"><span>Python</span><span>Flask</span><span>SQLite</span><span>HTML/CSS/JS</span><span>Waitress</span><span>PyWebView</span><span>PyInstaller</span><span>NSIS</span></div>
+              <a class="project-link" href="#lpg-agency" data-project-link="lpg-agency">Read the full case study →</a>
+            </div>
+          </article>
+
+          <article class="project" id="fieldmitra" data-project="fieldmitra">
+            <div class="project-visual project-visual--map">
+              <div class="map-grid"></div>
+              <span class="project-visual-label">FIELDMITRA / CENSUS FIELDWORK</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top"><span class="project-no">03</span><span class="project-type">Mobile-first system</span></div>
+              <h3>FieldMitra</h3>
+              <p class="project-desc">Overall first place, Figma Makethon, NIT Raipur. A mobile-first census fieldwork system with enumerator and supervisor roles, offline data entry and synchronisation with conflict handling, GPS-based map tracking, digital questionnaires and supervisor review workflows.</p>
+              <div class="tags"><span>mobile-first</span><span>offline sync</span><span>GPS tracking</span><span>questionnaires</span></div>
+              <a class="project-link" href="#fieldmitra" data-project-link="fieldmitra">Read the full case study →</a>
+            </div>
+          </article>
         </div>
       </div>
-      <div class="stage-nav">
-        <a href="#stage-2" class="nav-back">Back to Archive</a>
+    </section>
+
+    <!-- STAGE 4 — ABOUT / ARCHIVE CONTINUED -->
+    <section id="about" class="stage stage--about" data-stage="4" data-label="About">
+      <div class="stage-inner">
+        <div class="section-heading">
+          <span class="section-index">04 / THE PERSON</span>
+          <h2>Background &amp; craft</h2>
+          <p>The record behind the work — education, skills and recognition.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-block">
+            <h3>Education</h3>
+            <div class="about-item">
+              <span class="about-item-date">2024 — 2028</span>
+              <h4>B.Tech Computer Science &amp; Technology</h4>
+              <p>Honours specialisation in AI/ML · Shri Shankaracharya Professional University</p>
+            </div>
+          </div>
+
+          <div class="about-block">
+            <h3>Technical skills</h3>
+            <div class="skill-groups">
+              <div><span>Languages</span><p>Python, JavaScript, HTML, CSS</p></div>
+              <div><span>ML &amp; data</span><p>Gradient boosting, OpenCV, forecasting</p></div>
+              <div><span>Web &amp; maps</span><p>Flask, Leaflet, SQLite, Waitress</p></div>
+              <div><span>Desktop &amp; packaging</span><p>PyWebView, PyInstaller, NSIS</p></div>
+            </div>
+          </div>
+
+          <div class="about-block">
+            <h3>Recognition &amp; more</h3>
+            <div class="about-item">
+              <span class="about-item-date">1st place</span>
+              <h4>Figma Makethon, NIT Raipur</h4>
+              <p>FieldMitra — mobile-first census fieldwork system</p>
+            </div>
+            <div class="about-item">
+              <span class="about-item-date">2nd place</span>
+              <h4>Hand-Gesture Recognition</h4>
+              <p>Arduino / Python / OpenCV system controlling home devices, including a user-selected danger gesture that triggers an alarm using a CCTV feed.</p>
+            </div>
+            <div class="about-item">
+              <span class="about-item-date">Toolkit</span>
+              <h4>Lab Report Tools</h4>
+              <p>A student web toolkit: PDF cropping with overlapping boxes, mixed PDF/image print layouts, and automated generation of college-format front pages, certificates and indexes. Shared with students and used heavily around submission periods.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 5 — CONTACT -->
+    <section id="contact" class="stage stage--contact" data-stage="5" data-label="Contact">
+      <div class="stage-inner stage-inner--center">
+        <span class="section-index">05 / CONTACT</span>
+        <h2>Let's make something real.</h2>
+        <p class="contact-note">Open to collaboration, freelance work and conversations about practical software &amp; AI/ML systems.</p>
+        <a href="mailto:divyanshugumasta4933@gmail.com" class="contact-email">divyanshugumasta4933@gmail.com</a>
+        <div class="contact-links">
+          <a href="https://github.com/DivyanshuGumasta" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/divyanshu-gumasta-aba512332/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 Divyanshu Gumasta</p>
-      <div class="footer-links">
-        <a href="https://github.com/DivyanshuGumasta" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/divyanshu-gumasta-aba512332/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:divyanshugumasta4933@gmail.com" class="email-link">divyanshugumasta4933@gmail.com</a>
-      </div>
-    </div>
+  <footer class="site-footer">
+    <p>© 2026 Divyanshu Gumasta</p>
+    <p>Software Developer | AI/ML</p>
   </footer>
 
-  <!-- Three.js fallback script -->
+  <!-- Overlay host for timeline / case studies -->
+  <div id="overlayHost" class="overlay-host" role="dialog" aria-modal="true" hidden></div>
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="script.js"></script>
+  <script src="data.js"></script>
+  <script src="world.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

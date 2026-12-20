@@ -89,26 +89,33 @@ Despite experimental design, this is a professional portfolio. Must be usable by
 - Mobile-first responsive design
 - Image and asset optimization
 
+## Project Layout & Conventions
+
+| File | Role |
+|------|------|
+| `index.html` | All portfolio content as real, readable HTML text (5 stages) |
+| `style.css` | Atmosphere, layout, overlays, responsive + reduced-motion rules |
+| `data.js` | `window.PORTFOLIO` — all project/timeline content, no visuals |
+| `world.js` | Three.js world + scroll-driven camera path (`window.World`) |
+| `app.js` | Scroll orchestration, nav state, object interactions, overlays |
+
+**Rule:** When changing what a project says, edit `data.js` / `index.html`. When changing how something looks or is represented in 3D, edit `world.js` / `style.css`. Never mix the two. The Three.js and GSAP libraries load from CDN — no bundler, no `node_modules`, no build step.
+
 ## Verified Commands
 
 ```bash
-# Install dependencies (if any)
-npm install
+# Serve locally (no install, no build step)
+python3 -m http.server 8080
+# open http://localhost:8080
 
-# Development
-npm run dev   # or: npx live-server
+# Syntax-check all JavaScript
+node --check data.js && node --check world.js && node --check app.js
 
-# Build
-npm run build
-
-# Test
-npm test
-
-# Lint
-npm run lint
+# Deployment: repo Settings -> Pages -> Deploy from a branch -> main / (root)
+# Project site URL: https://DivyanshuGumasta.github.io/DivyanshuGumasta/
 ```
 
-*(Note: No build step is required for the static HTML/CSS/JS implementation. The Three.js and GSAP libraries are loaded via CDN.)*
+*(Three.js 0.160.0 and GSAP 3.12.2 are loaded from cdnjs — both verified reachable.)*
 
 ## Iterative Development Philosophy
 

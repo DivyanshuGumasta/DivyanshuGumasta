@@ -1,50 +1,55 @@
-# Divyanshu Gumasta — Portfolio Website
+# Divyanshu Gumasta — Portfolio
 
-An immersive, scroll-driven 3D portfolio website that reveals professional identity and projects through atmospheric environments.
+An immersive, scroll-driven 3D portfolio. Moving through the page floats a camera along a planned path through a foggy, monolithic world; artefacts and projects are revealed progressively. Alongside the experimental experience, everything remains readable and navigable as conventional HTML.
 
-## Vision
+## Run locally
 
-A website that feels like entering an unfamiliar world and gradually discovering the person and work behind it — not a conventional developer portfolio with a 3D background, but an immersive experience where the visitor floats through carefully composed environments.
+No build step. Open `index.html` directly, or serve the folder:
+
+```bash
+python3 -m http.server 8080
+# then open http://localhost:8080
+```
+
+## Structure
+
+| File | Role |
+|------|------|
+| `index.html` | All portfolio content as real, readable HTML (5 stages) |
+| `style.css` | Atmosphere, responsive layout, overlays, reduced-motion rules |
+| `data.js` | Portfolio content data — intentionally separated from visuals |
+| `world.js` | The Three.js world and scroll-driven camera path |
+| `app.js` | Scroll orchestration, navigation, object interactions, overlays |
+| `AGENTS.md` | Persistent creative vision and design principles for future sessions |
+
+Architecture: **content is independent of representation**. Projects are defined in `data.js` and rendered as HTML cards + case-study overlays; the same content can later be shown as a floating screen, a book, or any other metaphor without rewriting it.
 
 ## Stages
 
-### Stage 1: The Entrance
-An atmospheric 3D opening where the visitor faces a large mysterious structure floating in foggy space. Name and professional identity are displayed.
+1. **Entrance** — a large, mysterious monolithic presence in fog; name and role revealed.
+2. **Archive** — floating artefacts: a pocket watch (professional timeline), a field book (lab tools), an old screen (gateway to work).
+3. **Work** — selected projects with full case studies.
+4. **About** — education, technical skills, recognition.
+5. **Contact** — email, GitHub, LinkedIn.
 
-### Stage 2: The Archive
-Floating objects including an antique pocket watch. Clicking the watch opens an interactive timeline of professional and academic journey.
+## Design notes
 
-### Stage 3: The Work
-Projects presented through visual metaphors. Demonstrates how 3D environments can transition into other presentation styles.
-
-## Technology
-
-- HTML5, CSS3, vanilla JavaScript
-- Three.js for 3D entrance scene (CDN)
-- GSAP for animations (CDN)
-- Fully responsive, mobile-first design
-- Respects `prefers-reduced-motion`
+- Restrained palette: charcoal, deep black, stone, ash grey, muted silver, brass accents.
+- Cinematic fog, dust particles, drifting debris, monolithic structures — no neon cyberpunk or generic nebulae.
+- Scroll easing moves the *camera* through locations, not just past sections.
+- Objects are shortcuts, never required — conventional scroll and nav always work.
+- `prefers-reduced-motion` and a no-WebGL CSS fallback are supported.
 
 ## Content
 
-- **Name**: Divyanshu Gumasta
-- **Role**: Software Developer | AI/ML
-- **Education**: B.Tech Computer Science & Technology (Honours) with AI/ML specialisation, Shri Shankaracharya Professional University (2024–2028)
-- **Projects**: 
-  - MonsoonCast — Rainfall Forecasting for Farmers
-  - LPG Agency Management Software
-  - Lab Report Tools
-  - FieldMitra — Figma Makethon First Place, NIT Raipur
-  - Hand-Gesture Recognition — Second place model competition
-- **Contact**: divyanshugumasta4933@gmail.com
+Divyanshu Gumasta · Software Developer | AI/ML · B.Tech CST (Honours, AI/ML), Shri Shankaracharya Professional University (2024–2028).
 
-## Deployment
+Projects: MonsoonCast, LPG Agency Management Software, Lab Report Tools, FieldMitra (Figma Makethon, NIT Raipur — 1st place), Hand-Gesture Recognition (2nd place).
 
-The repository is at: `https://github.com/DivyanshuGumasta/DivyanshuGumasta.git`
+Contact: divyanshugumasta4933@gmail.com · [GitHub](https://github.com/DivyanshuGumasta) · [LinkedIn](https://www.linkedin.com/in/divyanshu-gumasta-aba512332/)
 
-This is a project-site repository (not `username.github.io`), so GitHub Pages should be configured for the `/root` directory.
+## Deploy
 
-## Development
+Repository: `https://github.com/DivyanshuGumasta/DivyanshuGumasta.git`
 
-See `AGENTS.md` for persistent creative vision, atmosphere, navigation philosophy, and implementation principles.
-README generated successfully
+This is a **project site** (repo name ≠ `username.github.io`). In the repository Settings → Pages, set Source to **Deploy from a branch → main / (root)**. Site URL: `https://DivyanshuGumasta.github.io/DivyanshuGumasta/`
